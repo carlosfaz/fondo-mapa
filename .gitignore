@@ -1,0 +1,5 @@
+/target/
+/capturas/
+*.ppm
+__pycache__/
+*.tmp

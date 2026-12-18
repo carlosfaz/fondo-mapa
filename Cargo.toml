@@ -1,0 +1,14 @@
+[package]
+name = "fondo-mapa"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# ninguna: se enlaza directamente con las bibliotecas del sistema
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
